@@ -72,7 +72,7 @@ export async function jpegsToPdf(pages) {
     const page = pdf.addPage([pw, ph]);
     page.drawImage(img, { x: 0, y: 0, width: pw, height: ph });
   }
-  pdf.setProducer('PDFノート');
+  pdf.setProducer('PDFolio');
   return (await pdf.save()).buffer;
 }
 
