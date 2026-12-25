@@ -1,6 +1,6 @@
 {
-  "name": "PDFノート",
-  "short_name": "PDFノート",
+  "name": "PDFolio",
+  "short_name": "PDFolio",
   "description": "iPhone・iPadで使えるPDFの閲覧・注釈・ページ編集・OCRアプリ。PDFは端末の中だけに保存します。",
   "start_url": "./",
   "scope": "./",
