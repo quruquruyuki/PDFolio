@@ -11,6 +11,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="/motion/motion.css">
 <link rel="stylesheet" href="css/app.css">
 <title>PDFolio</title>
 </head>
@@ -63,7 +64,7 @@
   </div>
 
   <div id="viewerBody" class="viewer-body">
-    <div id="pages" class="pages"></div>
+    <div id="pages" class="pages" data-m-off></div>
   </div>
 
   <div id="pageIndicator" class="page-indicator">1 / 1</div>
@@ -132,7 +133,7 @@
   <!-- サムネイル一覧（ジャンプ用） -->
   <aside id="thumbPanel" class="panel hidden">
     <div class="panel-head"><b>ページ一覧</b><div class="spacer"></div><button class="text-btn" data-close="thumbPanel">閉じる</button></div>
-    <div id="thumbGrid" class="thumb-grid"></div>
+    <div id="thumbGrid" class="thumb-grid" data-m-off></div>
   </aside>
 </section>
 
@@ -144,7 +145,7 @@
     <button class="text-btn strong" id="orgDone">完了</button>
   </header>
   <div class="org-hint muted small">タップで選択、長押しして並べ替え</div>
-  <div id="orgGrid" class="org-grid"></div>
+  <div id="orgGrid" class="org-grid" data-m-off></div>
   <nav class="toolbar main-bar">
     <button class="mtool" id="orgRotL">⟲<span>左に回転</span></button>
     <button class="mtool" id="orgRotR">⟳<span>右に回転</span></button>
@@ -248,6 +249,7 @@
 <div id="toast" class="toast hidden"></div>
 <div id="dropZone" class="drop-zone hidden"><div>ここにドロップしてPDFを追加</div></div>
 
+<script src="/motion/motion.js"></script>
 <script src="vendor/pdf-lib.min.js"></script>
 <script src="vendor/fontkit.umd.min.js"></script>
 <script type="module" src="js/app.js"></script>
